@@ -300,7 +300,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5db1e3cbb0ff2f545b7c2f62dce804fd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  enemy: {fileID: 7828471412785624795, guid: 28f4df19b55c3f348ae56d6483f0cd46, type: 3}
+  enemy:
+  - {fileID: 7828471412785624795, guid: 28f4df19b55c3f348ae56d6483f0cd46, type: 3}
+  - {fileID: 4170899977447546012, guid: c1c622bdc4b8390468fa18c12714308d, type: 3}
   isPlayerAlive: 1
 --- !u!1 &1434146811
 GameObject:
@@ -439,11 +441,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1813610298314327788, guid: 95b201b6c614d6f4baf649bbea158920, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: -0.06
       objectReference: {fileID: 0}
     - target: {fileID: 1813610298314327788, guid: 95b201b6c614d6f4baf649bbea158920, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 0.03
       objectReference: {fileID: 0}
     - target: {fileID: 1813610298314327788, guid: 95b201b6c614d6f4baf649bbea158920, type: 3}
       propertyPath: m_LocalPosition.z

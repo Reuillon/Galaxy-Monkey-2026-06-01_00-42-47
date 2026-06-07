@@ -5,7 +5,7 @@ using UnityEngine.UIElements;
 
 public class GameLoop : MonoBehaviour
 {
-    public GameObject enemy;
+    public GameObject[] enemy;
 
     public bool isPlayerAlive;
 
@@ -23,7 +23,7 @@ public class GameLoop : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        Debug.Log(isPlayerAlive);
+
     }
 
     private void FixedUpdate()
@@ -31,9 +31,10 @@ public class GameLoop : MonoBehaviour
         
         enemySpawnTimer += Time.fixedDeltaTime;
 
-        if (enemySpawnTimer >= 0.5f && isPlayerAlive)
+        if (enemySpawnTimer >= 1.0f && isPlayerAlive)
         {
             int randomSpawn = UnityEngine.Random.Range(0, 7);
+            int randomEnemy = UnityEngine.Random.Range(0, 2);
             float xSpawn;
             float zSpawn;
 
@@ -80,7 +81,7 @@ public class GameLoop : MonoBehaviour
 
 
 
-            Instantiate(enemy, new Vector3(xSpawn, 0.0f, zSpawn), Quaternion.identity);
+            Instantiate(enemy[randomEnemy], new Vector3(xSpawn, 0.0f, zSpawn), Quaternion.identity);
             enemySpawnTimer = 0.0f;
         }
        
